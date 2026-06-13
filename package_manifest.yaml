@@ -1,0 +1,18 @@
+manifestVersion: 1
+
+package:
+  name: com.robonix.lite3.unilidar_l2
+  version: 0.1.0
+  vendor: robonix
+  description: UniLidar L2 driver wrapper — declares lidar3d + IMU contracts.
+  license: MulanPSL-2.0
+
+capability_id: unilidar_l2
+
+build: bash scripts/build.sh
+start: bash scripts/start.sh
+
+capabilities:
+  - name: robonix/primitive/lidar/driver
+  - name: robonix/primitive/lidar/lidar3d
+  # - name: robonix/primitive/lidar/lidar_snapshot

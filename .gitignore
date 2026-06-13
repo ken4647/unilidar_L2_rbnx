@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Build artifacts
+rbnx-build/
+src/unilidar_sdk2/unitree_lidar_ros2/build/
+src/unilidar_sdk2/unitree_lidar_ros2/install/
+src/unilidar_sdk2/unitree_lidar_ros2/log/
+src/unilidar_sdk2/unitree_lidar_sdk/bin/
+src/unilidar_sdk2/unitree_lidar_sdk/build/
+src/unilidar_sdk2/unitree_lidar_sdk/examples/__pycache__/
+src/unilidar_sdk2/unitree_lidar_sdk/examples/*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ROS
+log/
+*.bag
+devel/
+install/
+build/
